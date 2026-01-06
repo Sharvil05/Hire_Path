@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "177508166275",
+    "project_id": "codecrafters-63c1b",
+    "storage_bucket": "codecrafters-63c1b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:177508166275:android:c984729a4c51da4159c9b6",
+        "android_client_info": {
+          "package_name": "com.example.preplink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZa067emW_QaAxP88EYiLkoZIv6WBbsJw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
